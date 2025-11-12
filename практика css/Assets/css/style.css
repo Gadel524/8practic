@@ -1,0 +1,40 @@
+body{
+background: #FFF0F5;
+}
+h1{
+    color: #4B0082;
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    text-align: center;
+}
+h2{
+    color: #FF8C00;
+    font-family:  'Arial', sans-serif;
+    font-size: 24px;
+    text-align: center;
+   
+}
+p{
+    color: #006400;
+    font-family: 'Verdana', sans-serif;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.6;
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 0 20px;
+   background-color:  #FFFACD;
+}
+article
+{
+ background-color: #E6F7FF;
+    color: #555;
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    text-align: center;
+    padding: 15px;
+    margin: 30px auto;
+    max-width: 700px;
+    border-left: 4px solid #87CEEB;
+    font-style: italic;
+}
